@@ -66,4 +66,9 @@ public class SQLiteDialect extends AbstractDialect {
     public @NotNull LimitClause limit() {
         return LIMIT_CLAUSE;
     }
+
+    @Override
+    public @NotNull InsertRenderContext getInsertRenderContext() {
+        return SQLiteInsertRenderContext.SQLite;
+    }
 }
