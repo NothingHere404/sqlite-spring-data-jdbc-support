@@ -1,1 +1,1 @@
-org.springframework.data.jdbc.repository.config.DialectResolver$JdbcDialectProvider=io.gitee.n__n.sqlite.spring.data.jdbc.support.SQLiteDialectProvider
+org.springframework.data.jdbc.core.dialect.DialectResolver$JdbcDialectProvider=io.gitee.n__n.sqlite.spring.data.jdbc.support.SQLiteDialectProvider

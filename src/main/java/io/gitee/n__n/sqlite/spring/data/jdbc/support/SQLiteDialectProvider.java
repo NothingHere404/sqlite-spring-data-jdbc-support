@@ -1,7 +1,7 @@
 package io.gitee.n__n.sqlite.spring.data.jdbc.support;
 
 import org.jetbrains.annotations.NotNull;
-import org.springframework.data.jdbc.repository.config.DialectResolver.JdbcDialectProvider;
+import org.springframework.data.jdbc.core.dialect.DialectResolver.JdbcDialectProvider;
 import org.springframework.data.relational.core.dialect.Dialect;
 import org.springframework.jdbc.core.JdbcOperations;
 
